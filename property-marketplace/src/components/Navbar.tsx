@@ -1,0 +1,114 @@
+'use client';
+
+import { useState } from 'react';
+import Link from 'next/link';
+import Image from 'next/image';
+
+export default function Navbar() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  return (
+    <nav className="fixed top-0 w-full bg-[#0C1A31]/85 backdrop-blur-sm z-50 border-b border-[#0C1A31]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex justify-between items-center h-56">
+          {/* Logo */}
+          <Link href="/" className="flex items-center">
+            <Image 
+              src="/K-SMC-main-logo-no-bg.png" 
+              alt="KSMC Group" 
+              width={600} 
+              height={200}
+              className="h-52 w-auto object-contain"
+              priority
+            />
+          </Link>
+
+          {/* Desktop Navigation */}
+          <div className="hidden md:flex items-center space-x-12">
+            <Link href="#ecosystem" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+              ECOSYSTEM
+            </Link>
+            <Link href="#impact" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+              IMPACT
+            </Link>
+            <Link href="#team" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+              TEAM
+            </Link>
+            <Link href="#contact" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+              CONNECT
+            </Link>
+            <button className="bg-[#C9A44B] text-[#0C1A31] px-6 py-2 text-sm font-medium tracking-wider uppercase hover:bg-[#d4b05f] transition-all">
+              MAKE AN ENQUIRY
+            </button>
+          </div>
+
+          {/* Mobile menu button */}
+          <button
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            className="md:hidden p-2 text-white"
+          >
+            <svg
+              className="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              {isMenuOpen ? (
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M6 18L18 6M6 6l12 12"
+                />
+              ) : (
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              )}
+            </svg>
+          </button>
+        </div>
+
+        {/* Mobile menu */}
+        {isMenuOpen && (
+          <div className="md:hidden py-6 space-y-6 border-t border-[#C9A44B]/20">
+            <Link
+              href="#ecosystem"
+              className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              ECOSYSTEM
+            </Link>
+            <Link
+              href="#impact"
+              className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              IMPACT
+            </Link>
+            <Link
+              href="#team"
+              className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              TEAM
+            </Link>
+            <Link
+              href="#contact"
+              className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              CONNECT
+            </Link>
+            <button className="w-full bg-[#C9A44B] text-[#0C1A31] px-6 py-3 text-sm font-medium tracking-wider uppercase">
+              MAKE AN ENQUIRY
+            </button>
+          </div>
+        )}
+      </div>
+    </nav>
+  );
+}

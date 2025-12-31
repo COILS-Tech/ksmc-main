@@ -1,0 +1,81 @@
+<svg width="2000" height="2000" viewBox="0 0 2000 2000" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .name {
+      font-family: "Trajan Pro", "Times New Roman", serif;
+      font-size: 200px;
+      font-weight: 600;
+      fill: #0C1A31;
+      letter-spacing: 10px;
+    }
+    .tagline {
+      font-family: "Montserrat", Arial, sans-serif;
+      font-size: 80px;
+      font-weight: 400;
+      letter-spacing: 10px;
+      fill: #C9A44B;
+    }
+    .arcOuter {
+      fill: none;
+      stroke: #C9A44B;
+      stroke-width: 32;
+      stroke-linecap: round;
+    }
+    .arcInner {
+      fill: none;
+      stroke: #C9A44B;
+      stroke-width: 16;
+      stroke-linecap: round;
+    }
+    .groundGold {
+      fill: none;
+      stroke: #C9A44B;
+      stroke-width: 18;
+      stroke-linecap: round;
+    }
+    .groundNavy {
+      fill: none;
+      stroke: #0C1A31;
+      stroke-width: 10;
+      stroke-linecap: round;
+    }
+    .divider {
+      stroke: #C9A44B;
+      stroke-width: 8;
+      stroke-linecap: round;
+    }
+  </style>
+
+  <!-- Outer and inner gold arcs -->
+  <path class="arcOuter" d="M380 720 Q1000 180 1620 720" />
+  <path class="arcInner" d="M430 720 Q1000 230 1570 720" />
+
+  <!-- Skyline (stylised to match your reference) -->
+  <g fill="#0C1A31" stroke="#C9A44B" stroke-width="6">
+    <!-- Left-mid tower -->
+    <rect x="770" y="640" width="90" height="260" />
+    <!-- Center tall tower -->
+    <rect x="940" y="560" width="110" height="340" />
+    <!-- Right-mid tower -->
+    <rect x="1110" y="620" width="95" height="280" />
+    <!-- Left small tower -->
+    <rect x="690" y="670" width="70" height="220" />
+    <!-- Right small tower -->
+    <rect x="1230" y="690" width="70" height="200" />
+  </g>
+
+  <!-- Ground curve (gold + navy layer) -->
+  <path class="groundGold" d="M420 780 Q1000 840 1580 780" />
+  <path class="groundNavy" d="M460 800 Q1000 860 1540 800" />
+
+  <!-- Brand name -->
+  <text x="1000" y="1150" text-anchor="middle" class="name">
+    K-SMC GROUP
+  </text>
+
+  <!-- Tagline divider + text -->
+  <line x1="520" y1="1240" x2="880" y2="1240" class="divider" />
+  <text x="1000" y="1270" text-anchor="middle" class="tagline">
+    Build • Curate • Connect
+  </text>
+  <line x1="1120" y1="1240" x2="1480" y2="1240" class="divider" />
+</svg>

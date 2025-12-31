@@ -1,0 +1,98 @@
+export default function CTA() {
+  return (
+    <section id="contact" className="py-32 px-4 sm:px-6 lg:px-8 bg-white">
+      <div className="max-w-7xl mx-auto">
+        <div className="text-center mb-16">
+          <p className="text-sm font-light tracking-[0.3em] uppercase text-[#C9A44B] mb-4">GET IN TOUCH</p>
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#0C1A31] mb-6">
+            Let's Work As One
+          </h2>
+          <p className="text-xl text-gray-600 font-light max-w-2xl mx-auto">
+            Whatever your vision, we'll help you protect it, grow it, and make it real - together.
+          </p>
+        </div>
+
+        {/* Contact form */}
+        <div className="max-w-3xl mx-auto bg-gray-50 p-10 md:p-14">
+          <form className="space-y-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <input
+                  type="text"
+                  placeholder="First Name"
+                  className="w-full px-0 py-4 border-0 border-b-2 border-[#C9A44B]/30 bg-transparent focus:outline-none focus:border-[#C9A44B] transition-colors text-lg"
+                />
+              </div>
+              <div>
+                <input
+                  type="text"
+                  placeholder="Last Name"
+                  className="w-full px-0 py-4 border-0 border-b-2 border-[#C9A44B]/30 bg-transparent focus:outline-none focus:border-[#C9A44B] transition-colors text-lg"
+                />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <input
+                  type="email"
+                  placeholder="Email Address"
+                  className="w-full px-0 py-4 border-0 border-b-2 border-[#C9A44B]/30 bg-transparent focus:outline-none focus:border-[#C9A44B] transition-colors text-lg"
+                />
+              </div>
+              <div>
+                <input
+                  type="tel"
+                  placeholder="Phone Number"
+                  className="w-full px-0 py-4 border-0 border-b-2 border-[#C9A44B]/30 bg-transparent focus:outline-none focus:border-[#C9A44B] transition-colors text-lg"
+                />
+              </div>
+            </div>
+
+            <div>
+              <textarea
+                rows={4}
+                placeholder="Your Message"
+                className="w-full px-0 py-4 border-0 border-b-2 border-[#C9A44B]/30 bg-transparent focus:outline-none focus:border-[#C9A44B] transition-colors text-lg resize-none"
+              />
+            </div>
+
+            <div className="flex items-center space-x-3">
+              <input type="checkbox" id="consent" className="w-4 h-4" />
+              <label htmlFor="consent" className="text-sm text-gray-600">
+                I agree to receive property updates from KSMC Properties
+              </label>
+            </div>
+
+            <button
+              type="submit"
+              className="w-full md:w-auto px-12 py-4 bg-[#C9A44B] text-[#0C1A31] font-medium tracking-wider uppercase hover:bg-[#d4b05f] transition-colors"
+            >
+              SUBMIT ENQUIRY
+            </button>
+          </form>
+        </div>
+
+        {/* Contact details */}
+        <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto text-center">
+          <div>
+            <p className="text-sm font-light tracking-wider uppercase text-[#C9A44B] mb-2">EMAIL</p>
+            <a href="mailto:info@ksmcgroup.com" className="text-lg font-medium text-[#0C1A31] hover:text-[#C9A44B] transition-colors">
+              info@ksmcgroup.com
+            </a>
+          </div>
+          <div>
+            <p className="text-sm font-light tracking-wider uppercase text-[#C9A44B] mb-2">PHONE</p>
+            <a href="tel:+234" className="text-lg font-medium text-[#0C1A31] hover:text-[#C9A44B] transition-colors">
+              +234 XXX XXX XXX
+            </a>
+          </div>
+          <div>
+            <p className="text-sm font-light tracking-wider uppercase text-[#C9A44B] mb-2">LOCATIONS</p>
+            <p className="text-lg font-medium text-[#0C1A31]">Lagos • Cape Town</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

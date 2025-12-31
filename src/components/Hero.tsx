@@ -25,25 +25,25 @@ export default function Hero() {
 
       <div className="relative z-10 max-w-6xl mx-auto text-center">
         {/* Animated intro text */}
-        <div className="mb-8 space-y-2">
-          <p className="text-xs md:text-sm font-light tracking-[0.4em] uppercase text-gray-400 animate-fade-in">
+        <div className="mb-8 space-y-2 animate-fade-in">
+          <p className="text-xs md:text-sm font-light tracking-[0.4em] uppercase text-gray-400">
             Real Estate. Finance. Marketing. Management. Development.
           </p>
         </div>
 
         {/* Main heading */}
-        <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold mb-8 leading-tight tracking-tight">
+        <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold mb-8 leading-tight tracking-tight animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
           Every Angle.
-          <span className="block mt-2 text-[#C9A44B]">One Ecosystem.</span>
+          <span className="block mt-2 text-[#C9A44B] animate-slide-in-right" style={{ animationDelay: '0.4s' }}>One Ecosystem.</span>
         </h1>
 
         {/* Subheading */}
-        <p className="text-lg md:text-xl font-light text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed">
+        <p className="text-lg md:text-xl font-light text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
           KSMC was built on one belief: real impact happens when everything connects.
         </p>
 
         {/* CTA Button */}
-        <button className="group relative px-10 py-4 bg-[#C9A44B] text-[#0C1A31] font-semibold text-base tracking-wide rounded-none hover:bg-[#d4b05f] transition-all duration-300 uppercase">
+        <button className="group relative px-12 py-4 bg-[#C9A44B] text-[#0C1A31] font-semibold text-base tracking-wide rounded-full hover:bg-[#d4b05f] hover:scale-105 transition-all duration-300 uppercase animate-scale-in shadow-lg hover:shadow-2xl" style={{ animationDelay: '0.8s' }}>
           <span className="relative z-10">Explore K-SMC Ecosystem</span>
         </button>
       </div>

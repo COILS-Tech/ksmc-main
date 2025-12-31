@@ -36,7 +36,7 @@ export default function Features() {
     <section id="ecosystem" className="scroll-mt-40 py-32 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
         {/* Section header */}
-        <div className="text-center mb-20">
+        <div className="text-center mb-20 animate-fade-in-up">
           <p className="text-sm font-light tracking-[0.3em] uppercase text-gray-500 mb-4">THE KSMC ECOSYSTEM</p>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#0C1A31] mb-6">
             Designed To Work Together.
@@ -52,16 +52,17 @@ export default function Features() {
           {features.map((feature, index) => (
             <div
               key={index}
-              className="group relative p-10 border-b border-r border-[#C9A44B]/30 hover:bg-[#0C1A31] hover:text-white transition-all duration-500 cursor-pointer"
+              className="group relative p-10 border-b border-r border-[#C9A44B]/30 hover:bg-[#0C1A31] hover:text-white transition-all duration-500 cursor-pointer hover:scale-105 hover:z-10 hover:shadow-2xl"
+              style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="mb-6">
-                <span className="text-sm font-light tracking-widest text-[#C9A44B] group-hover:text-[#C9A44B]">0{index + 1}</span>
+                <span className="text-sm font-light tracking-widest text-[#C9A44B] group-hover:text-[#C9A44B] transition-all duration-300">0{index + 1}</span>
               </div>
-              <h3 className="text-2xl font-bold mb-4 text-[#0C1A31] group-hover:text-white">{feature.title}</h3>
-              <p className="text-gray-600 group-hover:text-gray-300 font-light leading-relaxed mb-6">{feature.description}</p>
-              <a href={feature.link} className="inline-flex items-center text-sm font-medium tracking-wider uppercase text-[#0C1A31] group-hover:text-[#C9A44B]">
+              <h3 className="text-2xl font-bold mb-4 text-[#0C1A31] group-hover:text-white transition-colors duration-300">{feature.title}</h3>
+              <p className="text-gray-600 group-hover:text-gray-300 font-light leading-relaxed mb-6 transition-colors duration-300">{feature.description}</p>
+              <a href={feature.link} className="inline-flex items-center text-sm font-medium tracking-wider uppercase text-[#0C1A31] group-hover:text-[#C9A44B] transition-colors duration-300">
                 EXPLORE
-                <svg className="w-4 h-4 ml-2 group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 ml-2 group-hover:translate-x-2 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
               </a>

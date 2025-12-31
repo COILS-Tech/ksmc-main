@@ -25,16 +25,16 @@ export default function Navbar() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-12">
-            <Link href="#ecosystem" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+            <Link href="/#ecosystem" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
               ECOSYSTEM
             </Link>
-            <Link href="#impact" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+            <Link href="/#impact" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
               IMPACT
             </Link>
-            <Link href="#team" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+            <Link href="/#team" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
               TEAM
             </Link>
-            <Link href="#contact" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+            <Link href="/#contact" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
               CONNECT
             </Link>
             <button className="bg-[#C9A44B] text-[#0C1A31] px-6 py-2 text-sm font-medium tracking-wider uppercase hover:bg-[#d4b05f] transition-all">
@@ -76,28 +76,28 @@ export default function Navbar() {
         {isMenuOpen && (
           <div className="md:hidden py-6 space-y-6 border-t border-[#C9A44B]/20">
             <Link
-              href="#ecosystem"
+              href="/#ecosystem"
               className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               ECOSYSTEM
             </Link>
             <Link
-              href="#impact"
+              href="/#impact"
               className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               IMPACT
             </Link>
             <Link
-              href="#team"
+              href="/#team"
               className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               TEAM
             </Link>
             <Link
-              href="#contact"
+              href="/#contact"
               className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >

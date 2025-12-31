@@ -70,10 +70,10 @@ export default function Footer() {
               © 2025 KSMC GROUP. ALL RIGHTS RESERVED.
             </p>
             <div className="flex space-x-6 text-sm">
-              <Link href="#" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">
+              <Link href="/privacy-policy" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">
                 PRIVACY POLICY
               </Link>
-              <Link href="#" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">
+              <Link href="/terms-and-conditions" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">
                 TERMS & CONDITIONS
               </Link>
             </div>

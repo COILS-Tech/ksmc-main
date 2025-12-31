@@ -1,6 +1,6 @@
 export default function CTA() {
   return (
-    <section id="contact" className="scroll-mt-56 py-32 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="contact" className="scroll-mt-40 py-32 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <p className="text-sm font-light tracking-[0.3em] uppercase text-[#C9A44B] mb-4">GET IN TOUCH</p>

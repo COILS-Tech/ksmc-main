@@ -8,9 +8,9 @@ export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 w-full bg-[#0C1A31]/85 backdrop-blur-sm z-50 border-b border-[#0C1A31]">
+    <nav className="fixed top-0 w-full bg-white shadow-md z-50 border-b border-gray-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-56">
+        <div className="flex justify-between items-center h-40">
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image 
@@ -18,26 +18,26 @@ export default function Navbar() {
               alt="KSMC Group" 
               width={600} 
               height={200}
-              className="h-52 w-auto object-contain"
+              className="h-32 w-auto object-contain"
               priority
             />
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-12">
-            <Link href="/#ecosystem" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+          <div className="hidden md:flex items-center space-x-3">
+            <Link href="/#ecosystem" className="text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
               ECOSYSTEM
             </Link>
-            <Link href="/#impact" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+            <Link href="/#impact" className="text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
               IMPACT
             </Link>
-            <Link href="/#team" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+            <Link href="/#team" className="text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
               TEAM
             </Link>
-            <Link href="/#contact" className="text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase">
+            <Link href="/#contact" className="text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
               CONNECT
             </Link>
-            <button className="bg-[#C9A44B] text-[#0C1A31] px-6 py-2 text-sm font-medium tracking-wider uppercase hover:bg-[#d4b05f] transition-all">
+            <button className="bg-[#C9A44B] text-white px-8 py-2.5 text-xs font-medium tracking-wider uppercase hover:bg-[#d4b05f] transition-all border border-[#C9A44B] rounded-full">
               MAKE AN ENQUIRY
             </button>
           </div>
@@ -45,7 +45,7 @@ export default function Navbar() {
           {/* Mobile menu button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden p-2 text-white"
+            className="md:hidden p-2 text-[#0C1A31]"
           >
             <svg
               className="w-6 h-6"
@@ -74,31 +74,31 @@ export default function Navbar() {
 
         {/* Mobile menu */}
         {isMenuOpen && (
-          <div className="md:hidden py-6 space-y-6 border-t border-[#C9A44B]/20">
+          <div className="md:hidden py-6 space-y-6 border-t border-gray-200">
             <Link
               href="/#ecosystem"
-              className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              className="block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               ECOSYSTEM
             </Link>
             <Link
               href="/#impact"
-              className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              className="block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               IMPACT
             </Link>
             <Link
               href="/#team"
-              className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              className="block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               TEAM
             </Link>
             <Link
               href="/#contact"
-              className="block text-gray-300 hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              className="block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               CONNECT

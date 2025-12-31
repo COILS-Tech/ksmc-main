@@ -33,7 +33,7 @@ const features = [
 
 export default function Features() {
   return (
-    <section id="ecosystem" className="scroll-mt-56 py-32 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="ecosystem" className="scroll-mt-40 py-32 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
         {/* Section header */}
         <div className="text-center mb-20">

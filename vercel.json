@@ -1,0 +1,12 @@
+{
+  "buildCommand": "cd property-marketplace && npm install && npm run build",
+  "outputDirectory": "property-marketplace/.next",
+  "installCommand": "cd property-marketplace && npm install",
+  "framework": "nextjs",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/property-marketplace/$1"
+    }
+  ]
+}

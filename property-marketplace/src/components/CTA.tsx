@@ -89,7 +89,7 @@ export default function CTA() {
           </div>
           <div>
             <p className="text-sm font-light tracking-wider uppercase text-[#C9A44B] mb-2">LOCATIONS</p>
-            <p className="text-lg font-medium text-[#0C1A31]">Lagos • Cape Town</p>
+            <p className="text-lg font-medium text-[#0C1A31]">Abuja • Enugu • Cape Town • Johannesburg</p>
           </div>
         </div>
       </div>

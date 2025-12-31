@@ -1,6 +1,6 @@
 export default function HowItWorks() {
   return (
-    <section id="impact" className="py-32 px-4 sm:px-6 lg:px-8 bg-[#0C1A31] text-white">
+    <section id="impact" className="scroll-mt-56 py-32 px-4 sm:px-6 lg:px-8 bg-[#0C1A31] text-white">
       <div className="max-w-7xl mx-auto">
         {/* Section header */}
         <div className="text-center mb-20">

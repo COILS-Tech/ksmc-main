@@ -17,7 +17,7 @@ export default function Footer() {
                 className="h-32 w-auto object-contain"
               />
             </div>
-            <p className="text-gray-400 font-light leading-relaxed max-w-md mb-6">
+            <p className="font-inter text-gray-400 font-light leading-relaxed max-w-md mb-6">
               KSMC was built on one belief: real impact happens when everything connects. Through real estate, marketing, finance, and management, we create a seamless ecosystem built for the future.
             </p>
             <div className="flex space-x-4">
@@ -42,23 +42,23 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-sm font-medium tracking-wider uppercase mb-6 text-[#C9A44B]">QUICK LINKS</h4>
+            <h4 className="font-inter text-sm font-medium tracking-wider uppercase mb-6 text-[#C9A44B]">QUICK LINKS</h4>
             <ul className="space-y-3">
-              <li><Link href="#" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Our Story</Link></li>
-              <li><Link href="#ecosystem" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Ecosystem</Link></li>
-              <li><Link href="#impact" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Impact</Link></li>
-              <li><Link href="#team" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Team</Link></li>
+              <li><Link href="#" className="font-inter text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Our Story</Link></li>
+              <li><Link href="#ecosystem" className="font-inter text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Ecosystem</Link></li>
+              <li><Link href="#impact" className="font-inter text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Impact</Link></li>
+              <li><Link href="#team" className="font-inter text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Team</Link></li>
             </ul>
           </div>
 
           {/* Services */}
           <div>
-            <h4 className="text-sm font-medium tracking-wider uppercase mb-6 text-[#C9A44B]">SERVICES</h4>
+            <h4 className="font-inter text-sm font-medium tracking-wider uppercase mb-6 text-[#C9A44B]">SERVICES</h4>
             <ul className="space-y-3">
-              <li><Link href="#" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Real Estate</Link></li>
-              <li><Link href="#" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Marketing</Link></li>
-              <li><Link href="#" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Finance</Link></li>
-              <li><Link href="#" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Management</Link></li>
+              <li><Link href="#" className="font-inter text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Real Estate</Link></li>
+              <li><Link href="#" className="font-inter text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Marketing</Link></li>
+              <li><Link href="#" className="font-inter text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Finance</Link></li>
+              <li><Link href="#" className="font-inter text-gray-400 hover:text-[#C9A44B] transition-colors font-light">Management</Link></li>
             </ul>
           </div>
         </div>
@@ -66,14 +66,14 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-[#C9A44B]/20 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-sm text-gray-400 font-light">
+            <p className="font-inter text-sm text-gray-400 font-light">
               © 2025 KSMC GROUP. ALL RIGHTS RESERVED.
             </p>
             <div className="flex space-x-6 text-sm">
-              <Link href="/privacy-policy" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">
+              <Link href="/privacy-policy" className="font-inter text-gray-400 hover:text-[#C9A44B] transition-colors font-light">
                 PRIVACY POLICY
               </Link>
-              <Link href="/terms-and-conditions" className="text-gray-400 hover:text-[#C9A44B] transition-colors font-light">
+              <Link href="/terms-and-conditions" className="font-inter text-gray-400 hover:text-[#C9A44B] transition-colors font-light">
                 TERMS & CONDITIONS
               </Link>
             </div>

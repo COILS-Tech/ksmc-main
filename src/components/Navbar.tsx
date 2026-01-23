@@ -25,19 +25,19 @@ export default function Navbar() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-3">
-            <Link href="/#ecosystem" className="text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
+            <Link href="/#ecosystem" className="font-inter text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
               ECOSYSTEM
             </Link>
-            <Link href="/#impact" className="text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
+            <Link href="/#impact" className="font-inter text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
               IMPACT
             </Link>
-            <Link href="/#team" className="text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
+            <Link href="/#team" className="font-inter text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
               TEAM
             </Link>
-            <Link href="/#contact" className="text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
+            <Link href="/#contact" className="font-inter text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
               CONNECT
             </Link>
-            <Link href="/#contact" className="bg-[#C9A44B] text-white px-8 py-2.5 text-xs font-medium tracking-wider uppercase hover:bg-[#d4b05f] transition-all border border-[#C9A44B] rounded-full">
+            <Link href="/#contact" className="font-inter bg-[#C9A44B] text-white px-8 py-2.5 text-xs font-medium tracking-wider uppercase hover:bg-[#d4b05f] transition-all border border-[#C9A44B] rounded-full">
               MAKE AN ENQUIRY
             </Link>
           </div>
@@ -77,35 +77,35 @@ export default function Navbar() {
           <div className="md:hidden py-6 space-y-6 border-t border-gray-200">
             <Link
               href="/#ecosystem"
-              className="block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              className="font-inter block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               ECOSYSTEM
             </Link>
             <Link
               href="/#impact"
-              className="block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              className="font-inter block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               IMPACT
             </Link>
             <Link
               href="/#team"
-              className="block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              className="font-inter block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               TEAM
             </Link>
             <Link
               href="/#contact"
-              className="block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
+              className="font-inter block text-[#0C1A31] hover:text-[#C9A44B] transition-colors text-sm font-light tracking-wider uppercase"
               onClick={() => setIsMenuOpen(false)}
             >
               CONNECT
             </Link>
             <Link
               href="/#contact"
-              className="w-full bg-[#C9A44B] text-[#0C1A31] px-6 py-3 text-sm font-medium tracking-wider uppercase block text-center"
+              className="font-inter w-full bg-[#C9A44B] text-[#0C1A31] px-6 py-3 text-sm font-medium tracking-wider uppercase block text-center"
               onClick={() => setIsMenuOpen(false)}
             >
               MAKE AN ENQUIRY

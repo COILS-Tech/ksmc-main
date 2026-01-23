@@ -15,30 +15,42 @@ export default function HowItWorks() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div className="text-center group hover:scale-110 transition-transform duration-300 cursor-pointer animate-fade-in-up" style={{ animationDelay: '0.1s' }}>
             <div className="mb-4">
-              <div className="text-5xl md:text-6xl font-bold mb-2 text-[#C9A44B] group-hover:text-white transition-colors duration-300">₦50B+</div>
+              <div className="text-5xl md:text-6xl font-bold mb-2 text-[#C9A44B] group-hover:text-white transition-colors duration-300">$1M+</div>
               <p className="text-sm font-light tracking-wider uppercase text-gray-400 group-hover:text-[#C9A44B] transition-colors duration-300">Assets Under Management</p>
             </div>
           </div>
 
           <div className="text-center group hover:scale-110 transition-transform duration-300 cursor-pointer animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
             <div className="mb-4">
-              <div className="text-5xl md:text-6xl font-bold mb-2 text-[#C9A44B] group-hover:text-white transition-colors duration-300">2000+</div>
+              <div className="text-5xl md:text-6xl font-bold mb-2 text-[#C9A44B] group-hover:text-white transition-colors duration-300">1000+</div>
               <p className="text-sm font-light tracking-wider uppercase text-gray-400 group-hover:text-[#C9A44B] transition-colors duration-300">Properties Under Management</p>
             </div>
           </div>
 
           <div className="text-center group hover:scale-110 transition-transform duration-300 cursor-pointer animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
             <div className="mb-4">
-              <div className="text-5xl md:text-6xl font-bold mb-2 text-[#C9A44B] group-hover:text-white transition-colors duration-300">₦75B+</div>
+              <div className="text-5xl md:text-6xl font-bold mb-2 text-[#C9A44B] group-hover:text-white transition-colors duration-300">$15M+</div>
               <p className="text-sm font-light tracking-wider uppercase text-gray-400 group-hover:text-[#C9A44B] transition-colors duration-300">In Real Estate Sales</p>
             </div>
           </div>
 
           <div className="text-center group hover:scale-110 transition-transform duration-300 cursor-pointer animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
             <div className="mb-4">
-              <div className="text-5xl md:text-6xl font-bold mb-2 text-[#C9A44B] group-hover:text-white transition-colors duration-300">25K+</div>
+              <div className="text-5xl md:text-6xl font-bold mb-2 text-[#C9A44B] group-hover:text-white transition-colors duration-300">1000+</div>
               <p className="text-sm font-light tracking-wider uppercase text-gray-400 group-hover:text-[#C9A44B] transition-colors duration-300">Clients Served</p>
             </div>
+          </div>
+        </div>
+
+        {/* Land Partnership Section */}
+        <div className="mt-24 mb-16 max-w-5xl mx-auto">
+          <div className="bg-[#C9A44B]/10 border-2 border-[#C9A44B] p-10 md:p-12 text-center">
+            <h3 className="text-3xl md:text-4xl font-bold mb-6 text-[#C9A44B]">
+              Have Land? Let's Build Together
+            </h3>
+            <p className="text-lg md:text-xl font-light text-gray-300 leading-relaxed">
+              Do you have a land and want to add value? We come in with our expertise and funding to give you state of the art properties. Partner with KSMC Group for joint venture opportunities that transform your vision into reality.
+            </p>
           </div>
         </div>
 

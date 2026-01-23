@@ -42,9 +42,14 @@ export default function Features() {
             Designed To Work Together.
             <span className="block mt-2">Built To Work With You.</span>
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto font-light">
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto font-light mb-6">
             From funding to first impressions, from the sale to the stay - each step is handled by experts, seamlessly connected.
           </p>
+          <div className="mt-8 max-w-4xl mx-auto">
+            <p className="text-lg text-[#0C1A31] font-medium mb-4">
+              <span className="text-[#C9A44B] font-bold">Open to Joint Ventures:</span> We're willing partners ready to collaborate on your vision.
+            </p>
+          </div>
         </div>
 
         {/* Services grid */}

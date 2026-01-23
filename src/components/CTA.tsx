@@ -7,9 +7,14 @@ export default function CTA() {
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#0C1A31] mb-6">
             Let's Work As One
           </h2>
-          <p className="text-xl text-gray-600 font-light max-w-2xl mx-auto">
+          <p className="text-xl text-gray-600 font-light max-w-2xl mx-auto mb-6">
             Whatever your vision, we'll help you protect it, grow it, and make it real - together.
           </p>
+          <div className="max-w-3xl mx-auto mt-6 space-y-4">
+            <p className="text-lg text-[#0C1A31] font-medium">
+              <span className="text-[#C9A44B] font-bold">Joint Venture Partners Welcome:</span> Whether you're in the diaspora looking for trusted partners or a landowner seeking development expertise and funding, KSMC Group is ready to collaborate.
+            </p>
+          </div>
         </div>
 
         {/* Contact form */}
@@ -77,15 +82,20 @@ export default function CTA() {
         <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto text-center">
           <div>
             <p className="text-sm font-light tracking-wider uppercase text-[#C9A44B] mb-2">EMAIL</p>
-            <a href="mailto:info@ksmcgroup.com" className="text-lg font-medium text-[#0C1A31] hover:text-[#C9A44B] transition-colors">
-              info@ksmcgroup.com
+            <a href="mailto:info@ksmc-group.com" className="text-lg font-medium text-[#0C1A31] hover:text-[#C9A44B] transition-colors">
+              info@ksmc-group.com
             </a>
           </div>
           <div>
             <p className="text-sm font-light tracking-wider uppercase text-[#C9A44B] mb-2">PHONE</p>
-            <a href="tel:+234" className="text-lg font-medium text-[#0C1A31] hover:text-[#C9A44B] transition-colors">
-              +234 XXX XXX XXX
-            </a>
+            <div className="space-y-1">
+              <a href="tel:+2348065281411" className="block text-lg font-medium text-[#0C1A31] hover:text-[#C9A44B] transition-colors">
+                +234 806 528 1411 <span className="text-sm text-gray-500">(NG)</span>
+              </a>
+              <a href="tel:+27787828630" className="block text-lg font-medium text-[#0C1A31] hover:text-[#C9A44B] transition-colors">
+                +27 78 782 8630 <span className="text-sm text-gray-500">(SA)</span>
+              </a>
+            </div>
           </div>
           <div>
             <p className="text-sm font-light tracking-wider uppercase text-[#C9A44B] mb-2">LOCATIONS</p>

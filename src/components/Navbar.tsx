@@ -37,9 +37,9 @@ export default function Navbar() {
             <Link href="/#contact" className="text-[#0C1A31] hover:bg-[#0C1A31] hover:text-white transition-all text-xs font-medium tracking-wider uppercase px-6 py-2.5 border border-[#0C1A31] rounded-full">
               CONNECT
             </Link>
-            <button className="bg-[#C9A44B] text-white px-8 py-2.5 text-xs font-medium tracking-wider uppercase hover:bg-[#d4b05f] transition-all border border-[#C9A44B] rounded-full">
+            <Link href="/#contact" className="bg-[#C9A44B] text-white px-8 py-2.5 text-xs font-medium tracking-wider uppercase hover:bg-[#d4b05f] transition-all border border-[#C9A44B] rounded-full">
               MAKE AN ENQUIRY
-            </button>
+            </Link>
           </div>
 
           {/* Mobile menu button */}
@@ -103,9 +103,13 @@ export default function Navbar() {
             >
               CONNECT
             </Link>
-            <button className="w-full bg-[#C9A44B] text-[#0C1A31] px-6 py-3 text-sm font-medium tracking-wider uppercase">
+            <Link
+              href="/#contact"
+              className="w-full bg-[#C9A44B] text-[#0C1A31] px-6 py-3 text-sm font-medium tracking-wider uppercase block text-center"
+              onClick={() => setIsMenuOpen(false)}
+            >
               MAKE AN ENQUIRY
-            </button>
+            </Link>
           </div>
         )}
       </div>

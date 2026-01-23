@@ -37,16 +37,16 @@ export default function Features() {
       <div className="max-w-7xl mx-auto">
         {/* Section header */}
         <div className="text-center mb-20 animate-fade-in-up">
-          <p className="text-sm font-light tracking-[0.3em] uppercase text-gray-500 mb-4">THE KSMC ECOSYSTEM</p>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#0C1A31] mb-6">
+          <p className="font-inter text-sm font-light tracking-[0.3em] uppercase text-gray-500 mb-4">THE KSMC ECOSYSTEM</p>
+          <h2 className="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-[#0C1A31] mb-6">
             Designed To Work Together.
             <span className="block mt-2">Built To Work With You.</span>
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto font-light mb-6">
+          <p className="font-inter text-xl text-gray-600 max-w-3xl mx-auto font-light mb-6">
             From funding to first impressions, from the sale to the stay - each step is handled by experts, seamlessly connected.
           </p>
           <div className="mt-8 max-w-4xl mx-auto">
-            <p className="text-lg text-[#0C1A31] font-medium mb-4">
+            <p className="font-inter text-lg text-[#0C1A31] font-medium mb-4">
               <span className="text-[#C9A44B] font-bold">Open to Joint Ventures:</span> We're willing partners ready to collaborate on your vision.
             </p>
           </div>
@@ -61,11 +61,11 @@ export default function Features() {
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="mb-6">
-                <span className="text-sm font-light tracking-widest text-[#C9A44B] group-hover:text-[#C9A44B] transition-all duration-300">0{index + 1}</span>
+                <span className="font-inter text-sm font-light tracking-widest text-[#C9A44B] group-hover:text-[#C9A44B] transition-all duration-300">0{index + 1}</span>
               </div>
-              <h3 className="text-2xl font-bold mb-4 text-[#0C1A31] group-hover:text-white transition-colors duration-300">{feature.title}</h3>
-              <p className="text-gray-600 group-hover:text-gray-300 font-light leading-relaxed mb-6 transition-colors duration-300">{feature.description}</p>
-              <a href={feature.link} className="inline-flex items-center text-sm font-medium tracking-wider uppercase text-[#0C1A31] group-hover:text-[#C9A44B] transition-colors duration-300">
+              <h3 className="font-playfair text-2xl font-bold mb-4 text-[#0C1A31] group-hover:text-white transition-colors duration-300">{feature.title}</h3>
+              <p className="font-inter text-gray-600 group-hover:text-gray-300 font-light leading-relaxed mb-6 transition-colors duration-300">{feature.description}</p>
+              <a href={feature.link} className="font-inter inline-flex items-center text-sm font-medium tracking-wider uppercase text-[#0C1A31] group-hover:text-[#C9A44B] transition-colors duration-300">
                 EXPLORE
                 <svg className="w-4 h-4 ml-2 group-hover:translate-x-2 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />

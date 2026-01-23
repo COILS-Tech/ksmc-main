@@ -21,10 +21,10 @@ export default function Hero() {
       {showBanner && (
         <div className="absolute top-0 left-0 w-full bg-[#C9A44B] py-3 z-50 overflow-hidden">
           <div className="flex animate-marquee whitespace-nowrap">
-            <span className="inline-block px-8 text-[#0C1A31] font-semibold text-sm md:text-base">
+            <span className="font-inter inline-block px-8 text-[#0C1A31] font-semibold text-sm md:text-base">
               🏠 Bridging the Diaspora Trust Deficit • 💼 Joint Venture Partners Welcome • 🌍 Operating in Nigeria & South Africa • 🤝 Land Development Opportunities Available • 
             </span>
-            <span className="inline-block px-8 text-[#0C1A31] font-semibold text-sm md:text-base">
+            <span className="font-inter inline-block px-8 text-[#0C1A31] font-semibold text-sm md:text-base">
               🏠 Bridging the Diaspora Trust Deficit • 💼 Joint Venture Partners Welcome • 🌍 Operating in Nigeria & South Africa • 🤝 Land Development Opportunities Available • 
             </span>
           </div>
@@ -86,31 +86,31 @@ export default function Hero() {
       <div className="relative z-10 max-w-6xl mx-auto text-center">
         {/* Animated intro text */}
         <div className="mb-8 space-y-2 animate-fade-in">
-          <p className="text-xs md:text-sm font-light tracking-[0.4em] uppercase text-gray-400">
+          <p className="font-inter text-xs md:text-sm font-light tracking-[0.4em] uppercase text-gray-400">
             Real Estate. Finance. Marketing. Management. Development.
           </p>
         </div>
 
         {/* Main heading */}
-        <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold mb-8 leading-tight tracking-tight animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
+        <h1 className="font-playfair text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold mb-8 leading-tight tracking-tight animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
           Every Angle.
           <span className="block mt-2 text-[#C9A44B] animate-slide-in-right" style={{ animationDelay: '0.4s' }}>One Ecosystem.</span>
         </h1>
 
         {/* Subheading */}
-        <p className="text-lg md:text-xl font-light text-gray-300 mb-6 max-w-3xl mx-auto leading-relaxed animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
+        <p className="font-inter text-lg md:text-xl font-light text-gray-300 mb-6 max-w-3xl mx-auto leading-relaxed animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
           KSMC was built on one belief: real impact happens when everything connects.
         </p>
 
         {/* Diaspora Message */}
         <div className="mb-12 max-w-4xl mx-auto animate-fade-in-up" style={{ animationDelay: '0.7s' }}>
-          <p className="text-base md:text-lg font-light text-[#C9A44B] leading-relaxed border-l-4 border-[#C9A44B] pl-6 py-3">
+          <p className="font-inter text-base md:text-lg font-light text-[#C9A44B] leading-relaxed border-l-4 border-[#C9A44B] pl-6 py-3">
             We're poised to bridging the diaspora trust deficit back home, while ensuring they get value for their money.
           </p>
         </div>
 
         {/* CTA Button */}
-        <button className="group relative px-12 py-4 bg-[#C9A44B] text-[#0C1A31] font-semibold text-base tracking-wide rounded-full hover:bg-[#d4b05f] hover:scale-105 transition-all duration-300 uppercase animate-scale-in shadow-lg hover:shadow-2xl" style={{ animationDelay: '0.8s' }}>
+        <button className="font-inter group relative px-12 py-4 bg-[#C9A44B] text-[#0C1A31] font-semibold text-base tracking-wide rounded-full hover:bg-[#d4b05f] hover:scale-105 transition-all duration-300 uppercase animate-scale-in shadow-lg hover:shadow-2xl" style={{ animationDelay: '0.8s' }}>
           <span className="relative z-10">Explore K-SMC Ecosystem</span>
         </button>
       </div>

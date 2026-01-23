@@ -8,6 +8,12 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        'playfair': ['var(--font-playfair)', 'serif'],
+        'inter': ['var(--font-inter)', 'sans-serif'],
+        'headline': ['var(--font-playfair)', 'serif'],
+        'body': ['var(--font-inter)', 'sans-serif'],
+      },
       colors: {
         navy: '#0C1A31',
         gold: '#C9A44B',

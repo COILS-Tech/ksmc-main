@@ -1,105 +1,79 @@
 export default function CTA() {
   return (
-    <section id="contact" className="scroll-mt-40 py-32 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
-          <p className="font-inter text-sm font-light tracking-[0.3em] uppercase text-[#C9A44B] mb-4">GET IN TOUCH</p>
-          <h2 className="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-[#0C1A31] mb-6">
-            Let's Work As One
-          </h2>
-          <p className="font-inter text-xl text-gray-600 font-light max-w-2xl mx-auto mb-6">
-            Whatever your vision, we'll help you protect it, grow it, and make it real - together.
+    <section id="contact" className="scroll-mt-36 px-4 py-20 sm:px-6 lg:px-8 lg:py-24">
+      <div className="container-shell">
+        <div className="text-center mb-12">
+          <p className="section-label mb-4">Get In Touch</p>
+          <h2 className="section-title">Let's Work As One</h2>
+          <p className="section-body mx-auto mt-5 max-w-2xl">
+            Whether you are in the diaspora seeking trusted partners, or a landowner ready to build, KSMC is ready to collaborate.
           </p>
-          <div className="max-w-3xl mx-auto mt-6 space-y-4">
-            <p className="font-inter text-lg text-[#0C1A31] font-medium">
-              <span className="text-[#C9A44B] font-bold">Joint Venture Partners Welcome:</span> Whether you're in the diaspora looking for trusted partners or a landowner seeking development expertise and funding, KSMC Group is ready to collaborate.
-            </p>
-          </div>
         </div>
 
-        {/* Contact form */}
-        <div className="max-w-3xl mx-auto bg-gray-50 p-10 md:p-14">
+        <div className="ring-card p-7 sm:p-9 lg:p-12">
           <form className="space-y-6">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div>
-                <input
-                  type="text"
-                  placeholder="First Name"
-                  className="font-inter w-full px-0 py-4 border-0 border-b-2 border-[#C9A44B]/30 bg-transparent focus:outline-none focus:border-[#C9A44B] transition-colors text-lg"
-                />
-              </div>
-              <div>
-                <input
-                  type="text"
-                  placeholder="Last Name"
-                  className="font-inter w-full px-0 py-4 border-0 border-b-2 border-[#C9A44B]/30 bg-transparent focus:outline-none focus:border-[#C9A44B] transition-colors text-lg"
-                />
-              </div>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div>
-                <input
-                  type="email"
-                  placeholder="Email Address"
-                  className="font-inter w-full px-0 py-4 border-0 border-b-2 border-[#C9A44B]/30 bg-transparent focus:outline-none focus:border-[#C9A44B] transition-colors text-lg"
-                />
-              </div>
-              <div>
-                <input
-                  type="tel"
-                  placeholder="Phone Number"
-                  className="font-inter w-full px-0 py-4 border-0 border-b-2 border-[#C9A44B]/30 bg-transparent focus:outline-none focus:border-[#C9A44B] transition-colors text-lg"
-                />
-              </div>
-            </div>
-
-            <div>
-              <textarea
-                rows={4}
-                placeholder="Your Message"
-                className="font-inter w-full px-0 py-4 border-0 border-b-2 border-[#C9A44B]/30 bg-transparent focus:outline-none focus:border-[#C9A44B] transition-colors text-lg resize-none"
+            <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+              <input
+                type="text"
+                placeholder="First Name"
+                className="w-full rounded-2xl border border-[#0f1f3d]/15 bg-white/85 px-4 py-3.5 text-sm text-[#0f1f3d] outline-none transition focus:border-[#c9a44b]"
+              />
+              <input
+                type="text"
+                placeholder="Last Name"
+                className="w-full rounded-2xl border border-[#0f1f3d]/15 bg-white/85 px-4 py-3.5 text-sm text-[#0f1f3d] outline-none transition focus:border-[#c9a44b]"
               />
             </div>
 
-            <div className="flex items-center space-x-3">
-              <input type="checkbox" id="consent" className="w-4 h-4" />
-              <label htmlFor="consent" className="font-inter text-sm text-gray-600">
-                I agree to receive property updates from KSMC Properties
-              </label>
+            <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+              <input
+                type="email"
+                placeholder="Email Address"
+                className="w-full rounded-2xl border border-[#0f1f3d]/15 bg-white/85 px-4 py-3.5 text-sm text-[#0f1f3d] outline-none transition focus:border-[#c9a44b]"
+              />
+              <input
+                type="tel"
+                placeholder="Phone Number"
+                className="w-full rounded-2xl border border-[#0f1f3d]/15 bg-white/85 px-4 py-3.5 text-sm text-[#0f1f3d] outline-none transition focus:border-[#c9a44b]"
+              />
             </div>
 
-            <button
-              type="submit"
-              className="font-inter w-full md:w-auto px-12 py-4 bg-[#C9A44B] text-[#0C1A31] font-medium tracking-wider uppercase hover:bg-[#d4b05f] transition-colors"
-            >
-              SUBMIT ENQUIRY
+            <textarea
+              rows={5}
+              placeholder="Your Message"
+              className="w-full rounded-2xl border border-[#0f1f3d]/15 bg-white/85 px-4 py-3.5 text-sm text-[#0f1f3d] outline-none transition focus:border-[#c9a44b]"
+            />
+
+            <label className="flex items-start gap-3 text-sm text-[#53607a]">
+              <input type="checkbox" className="mt-1 h-4 w-4 accent-[#c9a44b]" />
+              I agree to receive property updates from KSMC Properties.
+            </label>
+
+            <button type="submit" className="button-primary w-full sm:w-auto">
+              Submit Enquiry
             </button>
           </form>
         </div>
 
-        {/* Contact details */}
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto text-center">
-          <div>
-            <p className="font-inter text-sm font-light tracking-wider uppercase text-[#C9A44B] mb-2">EMAIL</p>
-            <a href="mailto:info@ksmc-group.com" className="font-inter text-lg font-medium text-[#0C1A31] hover:text-[#C9A44B] transition-colors">
+        <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
+          <div className="ring-card p-6 text-center">
+            <p className="section-label mb-2">Email</p>
+            <a href="mailto:info@ksmc-group.com" className="text-lg font-semibold text-[#0f1f3d] hover:text-[#c9a44b]">
               info@ksmc-group.com
             </a>
           </div>
-          <div>
-            <p className="font-inter text-sm font-light tracking-wider uppercase text-[#C9A44B] mb-2">PHONE</p>
-            <div className="space-y-1">
-              <a href="tel:+2348065281411" className="font-inter block text-lg font-medium text-[#0C1A31] hover:text-[#C9A44B] transition-colors">
-                +234 806 528 1411 <span className="text-sm text-gray-500">(NG)</span>
-              </a>
-              <a href="tel:+27787828630" className="font-inter block text-lg font-medium text-[#0C1A31] hover:text-[#C9A44B] transition-colors">
-                +27 78 782 8630 <span className="text-sm text-gray-500">(SA)</span>
-              </a>
-            </div>
+          <div className="ring-card p-6 text-center">
+            <p className="section-label mb-2">Phone</p>
+            <a href="tel:+2348065281411" className="block text-base font-semibold text-[#0f1f3d] hover:text-[#c9a44b]">
+              +234 806 528 1411 (NG)
+            </a>
+            <a href="tel:+27787828630" className="mt-1 block text-base font-semibold text-[#0f1f3d] hover:text-[#c9a44b]">
+              +27 78 782 8630 (SA)
+            </a>
           </div>
-          <div>
-            <p className="font-inter text-sm font-light tracking-wider uppercase text-[#C9A44B] mb-2">LOCATIONS</p>
-            <p className="font-inter text-lg font-medium text-[#0C1A31]">Abuja • Enugu • Cape Town • Johannesburg</p>
+          <div className="ring-card p-6 text-center">
+            <p className="section-label mb-2">Locations</p>
+            <p className="text-base font-semibold text-[#0f1f3d]">Abuja • Enugu • Cape Town • Johannesburg</p>
           </div>
         </div>
       </div>

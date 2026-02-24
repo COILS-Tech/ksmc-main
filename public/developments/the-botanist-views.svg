@@ -1,0 +1,14 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12395A"/>
+      <stop offset="1" stop-color="#6FA5C4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#sky)"/>
+  <path d="M0 640L190 450L390 620L570 430L760 650L930 470L1120 640L1400 420V900H0V640Z" fill="#CFE4F2" fill-opacity="0.45"/>
+  <path d="M0 700L220 560L430 690L650 550L850 700L1080 560L1400 730V900H0V700Z" fill="#123047" fill-opacity="0.75"/>
+  <rect x="210" y="280" width="980" height="340" rx="16" fill="#F4FAFF" fill-opacity="0.2"/>
+  <text x="120" y="120" fill="#E4C978" font-family="Georgia, serif" font-size="70" font-weight="700">The Botanist Mountain Views</text>
+  <text x="124" y="178" fill="#E6F0FA" font-family="Arial, sans-serif" font-size="30" letter-spacing="2">SCENIC OUTLOOKS • LIFESTYLE-DRIVEN DESIGN</text>
+</svg>

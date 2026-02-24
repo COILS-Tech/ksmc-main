@@ -17,14 +17,14 @@ export default function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-4 sm:px-6 lg:px-8 pt-4">
       <nav className="container-shell glass-card rounded-2xl">
-        <div className="flex h-20 items-center justify-between">
+        <div className="flex h-28 items-center justify-between">
           <Link href="/" className="flex items-center" aria-label="KSMC Home">
             <Image
               src="/K-SMC-main-logo-no-bg.png"
               alt="KSMC Group"
               width={480}
               height={140}
-              className="h-14 w-auto object-contain"
+              className="h-20 w-auto object-contain lg:h-24"
               priority
             />
           </Link>

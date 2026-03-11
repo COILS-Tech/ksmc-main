@@ -68,6 +68,16 @@ const developmentCards: DevelopmentCard[] = [
     badge: 'New Addition',
     tags: ['South Africa', 'Pre-Sale', 'Strong Demand'],
   },
+  {
+    name: 'City Mall Enugu',
+    location: 'Enugu, Nigeria',
+    country: 'Nigeria',
+    image: '/developments/city-mall-enugu-exterior.png',
+    source: 'KSMC Nigeria Spotlight',
+    href: '/enugu-city-mall',
+    badge: 'Nigeria Spotlight',
+    tags: ['Retail Landmark', 'Enugu', 'Gallery Route'],
+  },
 ];
 
 const socialTours = [
@@ -110,6 +120,9 @@ export default function PropertyListings() {
     setActiveIndex((prev) => (prev === filteredCards.length - 1 ? 0 : prev + 1));
   };
 
+  const activeCardIsExternal = activeCard ? /^https?:\/\//.test(activeCard.href) : false;
+  const activeCardIsInternal = activeCard ? activeCard.href.startsWith('/') : false;
+
   return (
     <section id="properties" className="scroll-mt-36 px-4 py-20 sm:px-6 lg:px-8 lg:py-24">
       <div className="container-shell">
@@ -148,16 +161,34 @@ export default function PropertyListings() {
               <div className="absolute left-5 top-5 z-20 inline-flex items-center rounded-full bg-[#c9a44b] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.17em] text-[#0f1f3d]">
                 {activeCard.badge}
               </div>
-              <a href={activeCard.href} target="_blank" rel="noreferrer" className="block h-full">
-                <Image
-                  src={activeCard.image}
-                  alt={activeCard.name}
-                  width={1400}
-                  height={900}
-                  className="h-full min-h-[360px] w-full object-cover"
-                  priority
-                />
-              </a>
+              {activeCardIsInternal ? (
+                <Link href={activeCard.href} className="block h-full">
+                  <Image
+                    src={activeCard.image}
+                    alt={activeCard.name}
+                    width={1400}
+                    height={900}
+                    className="h-full min-h-[360px] w-full object-cover"
+                    priority
+                  />
+                </Link>
+              ) : (
+                <a
+                  href={activeCard.href}
+                  target={activeCardIsExternal ? '_blank' : undefined}
+                  rel={activeCardIsExternal ? 'noreferrer' : undefined}
+                  className="block h-full"
+                >
+                  <Image
+                    src={activeCard.image}
+                    alt={activeCard.name}
+                    width={1400}
+                    height={900}
+                    className="h-full min-h-[360px] w-full object-cover"
+                    priority
+                  />
+                </a>
+              )}
 
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0b1428]/85 to-transparent px-6 pb-6 pt-20 sm:px-8">
                 <h3 className="text-2xl font-bold text-white sm:text-3xl">{activeCard.name}</h3>
@@ -179,13 +210,24 @@ export default function PropertyListings() {
               <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#c9a44b]">{activeCard.source}</p>
               <h4 className="mt-3 text-2xl font-bold text-[#0f1f3d]">Preview, Discuss, Secure</h4>
               <p className="mt-3 text-sm leading-relaxed text-[#5a6780]">
-                Use the project links to evaluate each opportunity. Then contact KSMC for due diligence support, negotiation guidance, and next-step planning.
+                Explore each featured development visually, then contact KSMC for due diligence support, negotiation guidance, and next-step planning.
               </p>
 
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-                <a href={activeCard.href} target="_blank" rel="noreferrer" className="button-ghost flex-1 text-[10px]">
-                  View Project Site
-                </a>
+                {activeCardIsInternal ? (
+                  <Link href={activeCard.href} className="button-ghost flex-1 text-[10px]">
+                    Open Gallery
+                  </Link>
+                ) : (
+                  <a
+                    href={activeCard.href}
+                    target={activeCardIsExternal ? '_blank' : undefined}
+                    rel={activeCardIsExternal ? 'noreferrer' : undefined}
+                    className="button-ghost flex-1 text-[10px]"
+                  >
+                    {activeCardIsExternal ? 'View Project Site' : 'Discuss This Project'}
+                  </a>
+                )}
                 <Link href="/#contact" className="button-primary flex-1 text-[10px]">
                   Talk to KSMC
                 </Link>

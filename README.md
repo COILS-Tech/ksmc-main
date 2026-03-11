@@ -91,6 +91,39 @@ npm run dev
 
 4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
+### Contact Form SMTP
+
+The contact form sends mail through SMTP using environment variables. Copy `.env.example` to `.env.local` for local testing, then set the same values in Vercel for production.
+
+Required variables:
+
+```bash
+SMTP_HOST=smtpout.secureserver.net
+SMTP_PORT=465
+SMTP_USER=info@ksmc-group.com
+SMTP_PASS=your-email-password-or-app-password
+SMTP_FROM=info@ksmc-group.com
+```
+
+If your GoDaddy mailbox is Microsoft 365 instead of Professional Email/Titan, use:
+
+```bash
+SMTP_HOST=smtp.office365.com
+SMTP_PORT=587
+SMTP_USER=info@ksmc-group.com
+SMTP_PASS=your-password-or-app-password
+SMTP_FROM=info@ksmc-group.com
+```
+
+Captcha variables:
+
+```bash
+NEXT_PUBLIC_TURNSTILE_SITE_KEY=your-cloudflare-turnstile-site-key
+TURNSTILE_SECRET_KEY=your-cloudflare-turnstile-secret-key
+```
+
+For this project, production email secrets should be stored in Vercel, not GitHub, because the running site reads them at runtime. Use GitHub secrets only if you later add GitHub Actions that also need SMTP access.
+
 ### Build for Production
 
 ```bash

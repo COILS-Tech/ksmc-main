@@ -8,6 +8,7 @@ const navLinks = [
   { href: '/#ecosystem', label: 'Ecosystem' },
   { href: '/#impact', label: 'Impact' },
   { href: '/#properties', label: 'Projects' },
+  { href: '/careers', label: 'Careers' },
   { href: '/#contact', label: 'Contact' },
 ];
 

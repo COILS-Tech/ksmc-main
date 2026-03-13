@@ -42,7 +42,7 @@ export default function Features() {
             <span className="block mt-2 text-[#c9a44b]">Built To Work With You.</span>
           </h2>
           <p className="section-body mx-auto mt-6 max-w-3xl">
-            From funding to first impressions, from sales to management, each touchpoint is connected by one system.
+            From funding to first impressions, from sales to management, each touchpoint is connected by one system built for joint ventures, long-term value, and solid investment opportunities across Nigeria.
           </p>
         </div>
 

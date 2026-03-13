@@ -67,7 +67,7 @@ export default function Hero() {
               <span className="mt-2 block text-[#e0bc66]">One Ecosystem.</span>
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-[#d0d7e6] sm:text-lg animate-fade-up" style={{ animationDelay: '0.24s' }}>
-              KSMC was built on one belief: real impact happens when everything connects. We are bridging diaspora trust gaps with measurable value and transparent delivery.
+              KSMC Group helps clients pursue smart real estate investments in Nigeria through reliable execution, strong local insight, and carefully structured opportunities across Enugu, Abuja, and South Africa.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row animate-fade-up" style={{ animationDelay: '0.36s' }}>
               <Link href="/#ecosystem" className="button-primary min-w-[220px]">
